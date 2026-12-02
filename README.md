@@ -56,3 +56,7 @@ python demo_journal_figures.py
 - [APS style basics](https://journals.aps.org/authors/style-basics)
 - [RSC figures guidelines](https://www.rsc.org/journals-books-databases/author-and-reviewer-hub/authors-information/prepare-and-format/figures-graphics-images)
 - 设计思路借鉴了 [tysun1209/prl-style](https://github.com/tysun1209/prl-style) 和 [SciencePlots](https://github.com/garrettj403/SciencePlots)
+
+## License
+
+[MIT](LICENSE)
